@@ -85,8 +85,8 @@ When I’m not coding or inventing, you’ll find me **lost in a book** or **imm
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=maryam-a11213&show_icons=true&theme=midnight-purple&bg_color=0D1117&title_color=A78BFA&icon_color=7C3AED&text_color=C9D1D9&border_color=4C1D95&hide_title=false&include_all_commits=true&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maryam-a11213&layout=compact&theme=midnight-purple&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&border_color=4C1D95" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=maryamsalmanikhatibi&show_icons=true&theme=midnight-purple&bg_color=0D1117&title_color=A78BFA&icon_color=7C3AED&text_color=C9D1D9&border_color=4C1D95&hide_title=false&include_all_commits=true&count_private=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maryamsalmanikhatibi&layout=compact&theme=midnight-purple&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&border_color=4C1D95" width="48%" />
 </p>
 
 <p align="center">
@@ -98,8 +98,8 @@ When I’m not coding or inventing, you’ll find me **lost in a book** or **imm
 ## 📫 Let’s Connect
 
 <p align="center">
-  <a href="https://github.com/maryam-a11213">
-    <img src="https://img.shields.io/badge/GitHub-maryam--a11213-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://github.com/maryamsalmanikhatibi">
+    <img src="https://img.shields.io/badge/GitHub-maryamsalmanikhatibi?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <!-- Add LinkedIn / Email here if you wish -->
 </p>
